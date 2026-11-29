@@ -1,0 +1,6 @@
+{
+  "name": "BitePOS",
+  "description": "Small food business POS app with ordering, cash payment, Bluetooth thermal receipt printing, offline sales storage, and daily reports",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
